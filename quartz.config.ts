@@ -8,8 +8,8 @@ import * as Plugin from "./quartz/plugins"
  */
 const config: QuartzConfig = {
   configuration: {
-    pageTitle: "Quartz 4",
-    pageTitleSuffix: "",
+    pageTitle: "The Dark Dev Knight",
+    pageTitleSuffix: "- The Dark Dev Knight",
     enableSPA: true,
     enablePopovers: true,
     analytics: {
@@ -17,15 +17,16 @@ const config: QuartzConfig = {
     },
     locale: "en-US",
     baseUrl: "quartz.jzhao.xyz",
-    ignorePatterns: ["private", "templates", ".obsidian"],
+    ignorePatterns: ["private", "templates", ".obsidian", "Templates", "Assets","Excalidraw"],
     defaultDateType: "modified",
     theme: {
       fontOrigin: "googleFonts",
       cdnCaching: true,
       typography: {
-        header: "Schibsted Grotesk",
-        body: "Source Sans Pro",
+        header: "EB Garamond",
+        body: "EB Garamond",
         code: "IBM Plex Mono",
+        
       },
       colors: {
         lightMode: {

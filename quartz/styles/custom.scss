@@ -1,3 +1,128 @@
 @use "./base.scss";
+// @use "../../styles/variables.scss" as *;
+
 
 // put your custom CSS here!
+.angry {
+    color: grey;
+    font-weight: bold;
+    display: block; 
+    margin-left: auto;
+    margin-right: auto;
+    max-width: 50%;
+    text-align: center;
+    font-family: "Mansalva", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+    font-size: 2rem;
+}
+
+article img, article .mermaid {
+    display: block; 
+    margin-left: auto;
+    margin-right: auto;
+}
+
+article {
+    font-size: 1.2rem;
+    padding-top: 1.5rem;
+}
+
+article audio {
+    display: block; 
+    margin-left: auto;
+    margin-right: auto;
+    width: 66%;
+    margin-top: 1rem;
+    margin-bottom: 1rem;
+}
+
+.handwritten {
+    font-family: "Fleur De Leah", cursive;
+    font-weight: 400;
+    font-style: normal;
+    font-size: 2rem;
+    text-align: end;
+}
+
+.article-title::first-letter {
+    font-family: "Fleur De Leah", cursive;
+    font-weight: 40;
+    font-style: normal;
+    font-size: 6rem;
+    line-height: .4;       /* reduce altura de línea */
+    vertical-align: top;    /* alinea hacia arriba */
+    margin-top: 0.5rem;    
+    margin-right: .75rem;
+    margin-bottom: -0.5rem;
+    float: left;
+}
+.article-title {
+    font-size: 2rem;
+    font-family: "Meie Script", cursive;
+    margin-left: -2rem;
+    margin-bottom: 0;
+}
+article {
+    padding-top: 0;
+}
+
+article h2::first-letter {
+    font-family: "Fleur De Leah", cursive;
+    font-weight: 300;
+    font-style: normal;
+    font-size: 4rem;
+    line-height: .4;       /* reduce altura de línea */
+    vertical-align: top;    /* alinea hacia arriba */
+    margin-top: 0.5rem;    
+    margin-right: .5rem;
+    margin-bottom: -0.5rem;
+    float: left;
+}
+
+article h2 {
+    font-size: 1.6rem;
+    margin: 2.75rem auto 1rem -1rem;
+}
+
+.article-title::after {
+    content: "";
+    display: block;
+    border: 1px solid;
+    border-color: inherit;
+    margin-left: 3rem;
+    margin: -0.5rem 0 0 3rem;
+}
+
+article h3 {
+    font-weight: 700;
+    font-style: normal;
+    font-size: 1.6rem;    
+    margin: 2.5rem auto 1rem 0;
+}
+
+.mermaid {
+    display: flex;
+    justify-content: center;
+    margin: 1rem auto;
+    text-align: center;
+}
+
+.callout {
+    border: 0;
+    margin: 2rem auto;
+}
+.callout-title {
+    font-size: 1.4rem;
+}
+.callout-content {
+    font-size: 1.1rem;
+    padding-left: 2rem;
+}
+
+// .page-header {
+//     margin: 0 0 0 0 !important;
+// }
+.content-meta {
+    text-align: end;
+}

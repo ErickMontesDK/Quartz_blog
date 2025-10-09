@@ -6,7 +6,9 @@ const TagList: QuartzComponent = ({ fileData, displayClass }: QuartzComponentPro
   const tags = fileData.frontmatter?.tags
   if (tags && tags.length > 0) {
     return (
-      <ul class={classNames(displayClass, "tags")}>
+      <div className="tags_section">
+        <h3>Tags for this note</h3>
+        <ul class={classNames(displayClass, "tags")}>
         {tags.map((tag) => {
           const linkDest = resolveRelative(fileData.slug!, `tags/${tag}` as FullSlug)
           return (
@@ -18,6 +20,7 @@ const TagList: QuartzComponent = ({ fileData, displayClass }: QuartzComponentPro
           )
         })}
       </ul>
+      </div>
     )
   } else {
     return null
@@ -32,6 +35,9 @@ TagList.css = `
   gap: 0.4rem;
   margin: 1rem 0;
   flex-wrap: wrap;
+  border: 1px solid var(--lightgray);
+  border-radius: 8px;
+  padding: 0.4rem;
 }
 
 .section-li > .section > .tags {

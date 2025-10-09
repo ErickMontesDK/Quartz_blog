@@ -23,7 +23,7 @@ export const defaultContentPageLayout: PageLayout = {
     }),
     Component.ArticleTitle(),
     Component.ContentMeta(),
-    Component.TagList(),
+    
   ],
   left: [
     Component.PageTitle(),
@@ -38,12 +38,14 @@ export const defaultContentPageLayout: PageLayout = {
         { Component: Component.ReaderMode() },
       ],
     }),
-    Component.Explorer(),
+    Component.Explorer({useSavedState: false, folderDefaultState: "open"}),
   ],
   right: [
     Component.Graph(),
     Component.DesktopOnly(Component.TableOfContents()),
+    Component.TagList(),
     Component.Backlinks(),
+    Component.RecentNotes({ limit: 5, showTags: false, title: "Last notes",  }),
   ],
 }
 
